@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">DMForge</title>
+  <desc id="desc">Editorial-style banner for a focused outreach drafting tool.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f3e8"/>
+      <stop offset="1" stop-color="#e8e2d5"/>
+    </linearGradient>
+    <pattern id="grain" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="3" r=".8" fill="#174f45" opacity=".08"/>
+      <circle cx="11" cy="9" r=".7" fill="#e7674f" opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="url(#paper)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#grain)"/>
+  <path d="M0 255C220 208 365 296 576 245S952 186 1200 222V320H0Z" fill="#174f45" opacity=".1"/>
+  <g transform="translate(72 58)" font-family="Inter,Segoe UI,Arial,sans-serif">
+    <rect width="92" height="92" rx="24" fill="#174f45"/>
+    <path d="M25 28h27c15 0 24 7 24 18s-9 18-24 18H40L27 76l4-12h-6Z" fill="none" stroke="#f8f3e8" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="43" cy="46" r="3" fill="#e6b85c"/>
+    <circle cx="54" cy="46" r="3" fill="#e6b85c"/>
+    <circle cx="65" cy="46" r="3" fill="#e6b85c"/>
+    <text x="0" y="151" fill="#e7674f" font-size="14" font-weight="800" letter-spacing="2">FOCUSED WRITING TOOL</text>
+    <text x="0" y="208" fill="#16211f" font-family="Georgia,Times New Roman,serif" font-size="65" font-weight="600" letter-spacing="-3">DMForge</text>
+  </g>
+  <g transform="translate(660 45)" font-family="ui-monospace,SFMono-Regular,Consolas,monospace">
+    <rect width="470" height="230" rx="18" fill="#fffdf8" stroke="#cfc8bb"/>
+    <text x="26" y="36" fill="#68716e" font-size="12">MESSAGE BRIEF</text>
+    <rect x="26" y="53" width="418" height="42" rx="9" fill="#f5f1e8" stroke="#d9d3c7"/>
+    <text x="41" y="79" fill="#174f45" font-size="13">accessible landing pages for local studios</text>
+    <rect x="26" y="109" width="250" height="42" rx="9" fill="#f5f1e8" stroke="#d9d3c7"/>
+    <rect x="288" y="109" width="156" height="42" rx="9" fill="#f5f1e8" stroke="#d9d3c7"/>
+    <text x="41" y="135" fill="#68716e" font-size="13">independent owners</text>
+    <text x="304" y="135" fill="#68716e" font-size="13">warm</text>
+    <rect x="26" y="169" width="418" height="36" rx="9" fill="#174f45"/>
+    <text x="235" y="192" text-anchor="middle" fill="#fffdf8" font-size="13" font-weight="700">GENERATE ONE DRAFT</text>
+  </g>
+</svg>

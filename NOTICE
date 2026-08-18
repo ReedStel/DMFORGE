@@ -1,0 +1,9 @@
+DMForge
+Copyright (c) 2026 Reed Stelfox. All rights reserved.
+
+DMForge is source-available under the terms in LICENSE. It is not distributed under an
+OSI-approved open-source license.
+
+The application sends only the brief entered by the user to the OpenAI API project configured by
+the operator. Never place credentials, private customer data, or other sensitive information in a
+message brief.

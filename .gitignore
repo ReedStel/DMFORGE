@@ -1,0 +1,15 @@
+# Dependencies
+/node_modules/
+
+# Next.js outputs
+/.next/
+/out/
+
+# Local environment files; keep the documented template.
+.env*
+!.env.example
+
+# Logs and local tooling
+npm-debug.log*
+.DS_Store
+.vercel/
